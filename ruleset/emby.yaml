@@ -1,0 +1,9 @@
+# Emby rule-set (behavior: classical, DOMAIN-KEYWORD is used)
+# Do not put a policy name in payload; the policy is set by RULE-SET,emby,<policy>
+payload:
+  - DOMAIN-KEYWORD,uhdnow
+  - DOMAIN-KEYWORD,ntrrr
+  - DOMAIN-KEYWORD,xmsl
+  - DOMAIN-KEYWORD,xxlb
+  - DOMAIN-KEYWORD,42a39b3544d00fbe62753977d357ef71
+  - DOMAIN-KEYWORD,5671234.xyz
