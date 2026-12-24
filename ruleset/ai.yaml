@@ -1,0 +1,15 @@
+# AI rule-set (behavior: domain)
+# +.xxx equals DOMAIN-SUFFIX,xxx (matches the domain itself and subdomains)
+payload:
+  - '+.openai.com'
+  - '+.chatgpt.com'
+  - '+.oaistatic.com'
+  - '+.oaiusercontent.com'
+  - '+.oaistatsig.com'
+  - '+.openaimerge.com'
+  - '+.auth0.openai.com'
+  - '+.ct.sendgrid.net'
+  - '+.workos.com'
+  - '+.workoscdn.com'
+  - '+.intercom.io'
+  - '+.intercomcdn.com'
